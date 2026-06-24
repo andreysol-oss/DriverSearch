@@ -47,4 +47,10 @@ public class FinderBenchmarks
     public Driver[] Grid() => _grid.FindNearest5(_order, _drivers);
 }
 
-
+public class Program
+{
+    public static void Main(string[] args)
+    {
+        BenchmarkRunner.Run<FinderBenchmarks>();
+    }
+}
